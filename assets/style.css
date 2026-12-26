@@ -1,0 +1,80 @@
+:root{--ink:#1f2933;--muted:#616e7c;--accent:#0b5cab;--bg:#fff;--card:#f5f7fa;--line:#e4e7eb}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:10}
+nav{max-width:960px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+nav .brand{font-weight:700;color:var(--ink);margin-right:auto}
+nav a.active{border-bottom:2px solid var(--accent)}
+main{max-width:960px;margin:auto;padding:32px 20px 60px}
+h1{font-size:2rem;margin:0 0 .5em}h2{margin-top:1.8em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.hero img{width:100%;border-radius:8px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+.links a{display:inline-block;margin:0 10px 8px 0;padding:6px 14px;border:1px solid var(--accent);border-radius:20px}
+.item{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item.nothumb{grid-template-columns:1fr}
+.thumb{width:120px;height:90px;background:var(--card) center/cover;border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.7rem;text-align:center}
+.thumb img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.title{font-weight:600}.meta{color:var(--muted);font-size:.9rem}
+details{margin-top:6px}summary{cursor:pointer;color:var(--accent);font-size:.9rem}
+details p{font-size:.95rem;margin:.5em 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.card .thumb{width:100%;height:140px;border:0;border-radius:0}
+.card .body{padding:12px 14px}
+.todo{background:#fff8e1;border-left:4px solid #f2b705;padding:8px 12px;font-size:.9rem}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+.badge{background:#fff8e1;border:1px solid #f2b705;border-radius:10px;padding:0 8px;font-size:.7rem;font-weight:400;color:#8a6d00}
+.cols{display:grid;grid-template-columns:3fr 2fr;gap:40px}
+@media(max-width:720px){.cols{grid-template-columns:1fr}}
+.wide{margin:32px 0 0}.wide img{width:100%;max-height:560px;object-fit:cover;border-radius:8px;display:block}
+.banner{width:100%;height:220px;object-fit:cover;border-radius:8px;margin-bottom:24px}
+.cv-row{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:8px 0}
+.cv-row .yr{color:var(--muted)}.cv-row ul{margin:.3em 0 0;padding-left:1.1em}
+.thumb img.fig{object-fit:contain;background:#fff}
+.thumb.cover{background:#fff}.thumb.cover img{object-fit:contain}
+.card .thumb.cover{height:170px}
+.grid.g2{grid-template-columns:repeat(2,1fr)}.grid.g3{grid-template-columns:repeat(3,1fr)}.grid+.grid{margin-top:20px}
+@media(max-width:720px){.grid.g2,.grid.g3{grid-template-columns:1fr}}
+.grid.g2 .card .thumb.cover{height:210px}.grid.g3 .card .thumb.cover{height:260px}
+.thumb.ph{background:linear-gradient(135deg,#e4eaf2,#f5f7fa);color:var(--muted);font-weight:600;font-size:.9rem;padding:8px}
+.item .thumb{border:0;background:transparent}
+.item .thumb img.fig{border-radius:0}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.8);display:flex;align-items:center;justify-content:center;z-index:1000;cursor:zoom-out}
+.lb img{max-width:92vw;max-height:92vh;background:#fff;border-radius:6px}
+.thumb img.fig{cursor:zoom-in}
+/* Policy documents: cover left, title to the right, two per row */
+.grid.books{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.books .card{display:flex;flex-direction:row;align-items:center}
+.grid.books .card .thumb.cover{flex:0 0 110px;width:110px;height:150px;margin:10px 0 10px 10px}
+.grid.books .card .body{flex:1;min-width:0}
+@media(max-width:720px){.grid.books{grid-template-columns:1fr}}
+
+/* Design layer: report-like, muted colours drawn from the Lesotho photo */
+:root{--ink:#24272b;--muted:#63666a;--accent:#8c3f24;--bg:#faf8f4;--card:#f1ede5;--line:#ddd6ca;--slate:#34495a;
+  --serif:"Iowan Old Style",Charter,"Palatino Linotype",Palatino,Georgia,serif}
+header{background:var(--bg);border-top:4px solid var(--slate)}
+nav .brand{font:700 1.15rem var(--serif)}
+nav a:not(.brand){color:var(--slate);font-size:.95rem}
+nav a.active{color:var(--ink)}
+h1,h2{font-family:var(--serif);color:var(--slate);line-height:1.25}
+h1{font-size:2.3rem}
+h2{font-size:1.4rem;border-bottom:1px solid var(--line);padding-bottom:.35em;position:relative}
+h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:3px;background:var(--accent)}
+a{text-underline-offset:3px}
+.title{font-family:var(--serif);font-size:1.05rem;line-height:1.4}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent)}
+.card{background:#fff;border-radius:3px;transition:border-color .15s}
+.card:hover{border-color:#a99f8f}
+.card .thumb{border-bottom:1px solid var(--line)}
+.grid.books .card .thumb{border-bottom:0}
+.links a{border-radius:3px;border-color:var(--line);background:#fff}
+.links a:hover{border-color:var(--accent);text-decoration:none}
+.banner,.wide img{border-radius:2px}
+.wide figcaption{border-left:3px solid var(--accent);padding-left:10px;margin-top:10px;font-style:italic}
+.cv-row{border-bottom:1px solid var(--line)}
+.cv-row .yr{font-variant-numeric:tabular-nums}
+footer{background:var(--card);padding:28px 20px}
+@media(max-width:720px){nav{column-gap:14px}nav .brand{flex-basis:100%}nav a:not(.brand){font-size:.85rem}}
