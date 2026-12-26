@@ -78,4 +78,4 @@ a{text-underline-offset:3px}
 .cv-row .yr{font-variant-numeric:tabular-nums}
 footer{background:var(--card);padding:28px 20px}
 @media(max-width:720px){nav{column-gap:14px}nav .brand{flex-basis:100%}nav a:not(.brand){font-size:.85rem}}
-.portrait{width:180px;display:block;border-radius:2px}
+.portrait{width:240px;display:block;border-radius:2px}
