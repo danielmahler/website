@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>How (not?) to offset emissions | Daniel Gerszon Mahler</title><link rel="stylesheet" href="assets/style.css">
+<style>
+/* Plain article layout: serif text, no rules or colour accents */
+.post{max-width:700px;font:18px/1.65 var(--serif)}
+.post h1,.post h2{color:var(--ink)}
+.post h1{font-size:2rem;margin-bottom:1em}
+.post h2{font-size:1.25rem;border:0;padding:0;margin:2em 0 .6em}
+.post h2::after{content:none}
+.post table{width:100%;border-collapse:collapse;margin:1.5em 0;font-size:.95rem;font-variant-numeric:tabular-nums;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.post th,.post td{padding:5px 8px;text-align:right;vertical-align:bottom;font-weight:400}
+.post th:first-child,.post td:first-child{text-align:left;padding-left:0}
+.post thead{border-bottom:1px solid var(--ink)}
+.post .math.display{display:block;overflow-x:auto}
+.post #sources~ul{list-style:none;padding:0;font-size:.85rem;line-height:1.5}
+.post #sources~ul li{padding-left:1.8em;text-indent:-1.8em;margin-bottom:.5em;overflow-wrap:anywhere}
+</style>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script></head>
+<body>
+<header><nav><a class="brand" href="index.html">Daniel Gerszon Mahler</a>
+<a href="index.html">Home</a><a href="research.html">Research</a><a href="writing.html">Other writing</a><a href="media.html">Media &amp; Policy</a><a href="cv.html">CV</a><a class="active" href="offset.html">Offsetting</a></nav></header>
+<main class="post">
+<h1 id="how-not-to-offset-emissions">How (not?) to offset emissions</h1>
+<p>My CO₂ emissions are probably among the 10% highest globally, with at least three-quarters coming from flying. These emissions contribute to climate change and the social and economic damage it causes. Many of those who will bear the consequences of this damage are poor and not yet born. I would like to offset this damage, and this post concerns my thoughts on how to do so. My conclusion for now is to give $10 to a cost-effective charity for every tonne of CO₂-equivalent I emit. This is a cautious figure, with my best guess being closer to $1, but because there is massive uncertainty, I prefer the higher one.</p>
+<h2 id="why-not-simply-undo-the-emissions">Why not simply undo the emissions?</h2>
+<p>My starting point was to find ways to offset the emissions I have caused. There are many ways to do so:</p>
+<ol type="1">
+<li><p><em>Carbon removal</em>. The most literal way is to pay someone to take the same amount of CO₂ back out of the air. For example, <a href="https://charmindustrial.com/buy">Charm Industrial</a>, which turns plant waste into oil and stores it underground, charges $600 per tonne plus a $10 verification fee.</p></li>
+<li><p><em>Sustainable aviation fuel (SAF)</em>. With the majority of my emissions coming from flying, paying for SAF could be another option. At <a href="https://www.easa.europa.eu/en/domains/environment/eaer/sustainable-aviation-fuels/saf-market">2023 European prices</a>, replacing one economy passenger’s share of the jet fuel on a London–New York round trip with SAF would cost about €500.</p></li>
+<li><p><em>Conventional carbon offsets</em>. Conventional carbon offsets, such as paying to protect a forest, are another route. On <a href="https://marketplace.goldstandard.org/collections/projects">Gold Standard</a>, a platform that certifies carbon offset projects, this can be as cheap as around $8 per tonne.</p></li>
+<li><p><em>Climate funds</em>. Yet another route is a climate fund that pushes for better policy and technology. <a href="https://www.founderspledge.com/research/climate-and-lifestyle-report">Founders Pledge</a>, a nonprofit that researches effective giving, estimates that some such climate funds have averted a tonne of CO₂ for less than $10 in expectation, and potentially much less.</p></li>
+</ol>
+<p>I struggle with all four of these options. The first two are prohibitively expensive. The third option is known to not always work in practice. A study covering about a fifth of all carbon credits issued estimates that less than 16% represented real emission reductions (<a href="https://doi.org/10.1038/s41467-024-53645-z">Probst et al., 2024</a>). The fourth option is highly uncertain, as the expected effect comes from a very small chance of a large success. If using either of the last two options, I would probably multiply the amount by some factor in order to increase the probability that I am actually causing change.</p>
+<p>These caveats about emission offsetting lead me to a different approach. I would like to offset the damage done rather than the emissions themselves. I therefore ask how much damage a tonne causes, and how much I would need to give to an effective cause to create at least that much good. My ‘offset’ will benefit different people, and some might say this is not an offset at all. I discuss this along with other limitations at the end.</p>
+<h2 id="a-common-unit">A common unit</h2>
+<p>For this approach to work, I need to express my climate damages and the good done by a charitable cause in the same unit. The most common metric to that end is the social cost of carbon, which measures the monetary value of the damage caused by a tonne of CO₂ emissions. Yet it is not suited for this purpose. The model behind a widely cited figure of $185 per tonne (<a href="https://doi.org/10.1038/s41586-022-05224-9">Rennert et al. 2022</a>) values a death in a poor country below one in a rich country, and counts a lost dollar the same whoever loses it. For this purpose, I prefer a measure that values every life equally and reflects the diminishing marginal utility of income.</p>
+<p>I use the unit created by <a href="https://coefficientgiving.org">Coefficient Giving</a>, a philanthropic funder and advisor that has directed over $8 billion in grants. Coefficient Giving works with the unit CG$. One CG$ is the welfare gained by giving $1 to someone who earns $50,000 a year. Utility is assumed to be logarithmic in income, which means that a dollar to someone earning $500 is worth CG$100. Health is counted in disability-adjusted life years (DALYs), roughly years of healthy life lost. One DALY is valued at CG$100,000, wherever the person lives.</p>
+<p>The donation per tonne is then a simple ratio:</p>
+<p><span class="math display">\[\color{#1f4e79}{\text{donation per tonne (\$/t)}} = \frac{\color{#8b2e2e}{\text{damage per tonne (CG\$/t)}}}{\color{#2f6b4f}{\text{good per dollar given (CG\$/\$)}}} \tag{1}\]</span></p>
+<h2 id="the-damage-per-tonne">The damage per tonne</h2>
+<p>Estimating the damage per tonne involves an enormous amount of uncertainty. It requires projecting how much a tonne of CO₂ warms the planet, how economies and populations will develop over many decades or centuries, how warming will affect them, and how well people will adapt.</p>
+<p>Together with Benoit Decerf and Stéphane Hallegatte, I have done <a href="https://doi.org/10.1596/1813-9450-11316">some work</a> trying to quantify this, yet we only capture the damage done by a tonne to income distributions. Instead, I use <a href="https://rethinkpriorities.org/wp-content/uploads/2026/05/Publication-Version-Climate-x-GHD.pdf">Clare and Vargas (2026)</a>, a study by <a href="https://rethinkpriorities.org">Rethink Priorities</a>, which is a research organization that advises foundations and nonprofits.</p>
+<p>Conveniently, Clare and Vargas (2026) estimated damages in CG$. Their estimate before any adjustment for effects on economic growth is about CG$2,000 per tonne, which captures damages from changes in crop yields and their effects on agricultural markets, temperature-related deaths as well as deaths from air pollution, climate tipping points (based on <a href="https://doi.org/10.1073/pnas.2103081118">Dietz et al., 2021</a>), and more.</p>
+<p>The authors next attempt to account for the possibility that warming slows economic growth rather than just reducing the level of economic output. This adjustment matters most and is the least settled (<a href="https://doi.org/10.1038/nature15725">Burke et al., 2015</a>; <a href="https://academic.oup.com/qje/article-abstract/141/2/889/8490467">Bilal and Känzig, 2026</a>; <a href="https://doi.org/10.1038/s41558-024-01990-8">Waidelich et al., 2024</a>; <a href="https://doi.org/10.3386/w32761">Nath et al., 2024</a>). I am not convinced there is a growth effect, so I leave it out of my baseline case. Yet for my cautious case, I follow Clare and Vargas and use a multiplier of 5, giving about CG$10,000.</p>
+<p>These figures are in 2020 dollars. US <a href="https://data.imf.org/en/datasets/IMF.STA:CPI">inflation</a> has been about 30% since then, so the baseline damage is about <span style="color:#8b2e2e">CG$2,600</span> per tonne and the cautious one about <span style="color:#8b2e2e">CG$13,000</span>. This is the numerator for equation 1.</p>
+<h2 id="the-good-per-dollar">The good per dollar</h2>
+<p>Next I need to find the good done by a charitable cause using the CG$ unit. The more good the cause does per dollar, the lower the monetary amount needed to offset the damage, because the higher the denominator is. I use <a href="https://www.givewell.org">GiveWell</a>, a nonprofit that researches where donations save or improve lives the most per dollar, and particularly their top charities, as these are backed by strong evidence and are highly cost-effective.</p>
+<p>GiveWell uses a different unit from Coefficient Giving. It measures effectiveness in multiples of an estimate of the value of giving cash to poor households. GiveWell currently funds opportunities that are at least 6 times as good as that benchmark and estimates that their top charities are at least 9 times as good as their benchmark. For example, <a href="https://www.givewell.org/international/technical/programs/insecticide-treated-nets">distributing nets against malaria</a> is about 9 to 23 times as good as the benchmark. I use 9 as my baseline case and 6 for the cautious one.</p>
+<p>To apply these numbers, I need to convert between GiveWell’s units and CG$. Fortunately, Coefficient Giving, which is one of GiveWell’s largest funders, has a conversion between their unit and GiveWell’s. It stated in <a href="https://coefficientgiving.substack.com/p/increasing-our-2026-allocation-to">July 2026</a> that CG$1,000 per dollar corresponds to roughly 4.5 on GiveWell’s scale. I assume this conversion factor is in current dollars.</p>
+<p>A dollar given is therefore worth</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{Central:}\quad &amp; 9\ \times \frac{\text{CG\$}1{,}000 \text{ per dollar}}{4.5} = \color{#2f6b4f}{\text{CG\$}2{,}000 \text{ per dollar}} \\
+\text{Cautious:}\quad &amp; 6\ \times \frac{\text{CG\$}1{,}000 \text{ per dollar}}{4.5}  \approx \color{#2f6b4f}{\text{CG\$}1{,}333 \text{ per dollar}}
+\end{aligned}
+\]</span></p>
+<p>This gives the denominator for equation 1.</p>
+<h2 id="dollars-to-donate-per-tonne-of-damage">Dollars to donate per tonne of damage</h2>
+<p>Putting the two together, the table applies equation 1 to each case. The <span style="color:#8b2e2e">damage per tonne</span> divided by the <span style="color:#2f6b4f">good done per dollar</span> gives the <span style="color:#1f4e79">amount to give per tonne</span>.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th><span style="color:#8b2e2e">(1) Damage per tonne</span></th>
+<th><span style="color:#2f6b4f">(2) Good done per dollar</span></th>
+<th><span style="color:#1f4e79">(3) Amount to give per tonne</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Central</td>
+<td><span style="color:#8b2e2e">CG$2,600</span></td>
+<td><span style="color:#2f6b4f">CG$2,000</span></td>
+<td><span style="color:#1f4e79">$1.30</span></td>
+</tr>
+<tr>
+<td>Cautious</td>
+<td><span style="color:#8b2e2e">CG$13,000</span></td>
+<td><span style="color:#2f6b4f">CG$1,333</span></td>
+<td><span style="color:#1f4e79">$9.75</span></td>
+</tr>
+</tbody>
+</table>
+<p>I choose the cautious figure and round it up from $9.75 to $10. It means that for every tonne of emissions, I should donate $10. Now I just need to calculate my total emissions, which is easily done using online tools such as the <a href="https://offset.climateneutralnow.org/footprintcalc">UN carbon footprint calculator</a>.</p>
+<h2 id="limitations">Limitations</h2>
+<p>I am aware that this approach has several limitations, some empirical and some moral.</p>
+<p><em>The damage estimate is imprecise and incomplete.</em> It involves significant uncertainty and leaves out, among other things, conflict, the risk of human extinction, and harm to animals. As such, the cautious figure is not a worst case.</p>
+<p><em>It does not compensate the people affected.</em> A child protected from malaria today is generally not the person who will suffer from a heat wave or a failed harvest decades from now. I’m sort of working with Kaldor–Hicks compensation. An outcome counts as an improvement if the winners gain enough that they could compensate the losers, even though no compensation is actually made. A moral objection is that this ignores that a benefit to one person does not cancel a wrong done to another.</p>
+<p><em>It mixes two moral frameworks.</em> My wish to offset comes from a duty not to harm others that has roots in Kant’s work and W. D. Ross’s duty of non-maleficence, which can be applied to emissions (<a href="https://wwnorton.com/books/climate-matters/">Broome 2012</a>). But the way I choose where to compensate follows a utilitarian logic. A utilitarian, however, sees no special reason to tie giving to emissions at all (<a href="https://doi.org/10.1080/21550085.2022.2104093">Stefánsson 2022</a>). The aim is to do as much good as possible with whatever one can give. I hence borrow from two different moral frameworks, which is inconsistent. Paying for verified carbon removal would come closer to respecting the duty.</p>
+<p><em>Giving is not a substitute for emitting less.</em> Finally, the ideal response to the harm from my emissions is not to cause it, which, in my case, primarily involves flying less. With travel needed for work and to see family, I find this difficult. Yet I am aware that offsetting may make me feel I have done my part and try less hard to cut my emissions. Still, for the emissions I do not manage to avoid, this is the best I have come up with so far.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Ackva, J. (updated 2020). <a href="https://www.founderspledge.com/research/climate-and-lifestyle-report">Climate and lifestyle report</a>. Founders Pledge.</li>
+<li>Bilal, A. and Känzig, D. R. (2026). <a href="https://academic.oup.com/qje/article-abstract/141/2/889/8490467">The macroeconomic impact of climate change — global versus local temperature</a>. The Quarterly Journal of Economics, 141(2), 889–944.</li>
+<li>Broome, J. (2012). <em>Climate Matters — Ethics in a Warming World</em>. W. W. Norton.</li>
+<li>Burke, M., Hsiang, S. M. and Miguel, E. (2015). <a href="https://doi.org/10.1038/nature15725">Global non-linear effect of temperature on economic production</a>. Nature, 527, 235–239.</li>
+<li>Charm Industrial. <a href="https://charmindustrial.com/buy">Carbon removal purchase page</a>.</li>
+<li>Clare, A. and Vargas, T. R. (2026). <a href="https://rethinkpriorities.org/wp-content/uploads/2026/05/Publication-Version-Climate-x-GHD.pdf">Cross-cause cost-effectiveness — climate change versus global health and development</a>. Rethink Priorities.</li>
+<li>Coefficient Giving (2026). <a href="https://coefficientgiving.substack.com/p/increasing-our-2026-allocation-to">Increasing our 2026 allocation to GiveWell’s recommendations to $1 billion</a>.</li>
+<li>Dietz, S., Rising, J., Stoerk, T. and Wagner, G. (2021). <a href="https://doi.org/10.1073/pnas.2103081118">Economic impacts of tipping points in the climate system</a>. PNAS, 118(34), e2103081118.</li>
+<li>European Union Aviation Safety Agency. <a href="https://www.easa.europa.eu/en/domains/environment/eaer/sustainable-aviation-fuels/saf-market">Sustainable aviation fuel market</a>.</li>
+<li>GiveWell. <a href="https://www.givewell.org/international/technical/programs/insecticide-treated-nets">Insecticide-treated nets</a>.</li>
+<li>Hallegatte, S., Mahler, D. G. and Decerf, B. (2026). <a href="https://doi.org/10.1596/1813-9450-11316">The poverty cost of greenhouse gas emissions</a>. Policy Research Working Paper 11316, World Bank.</li>
+<li>International Monetary Fund. <a href="https://data.imf.org/en/datasets/IMF.STA:CPI">Consumer Price Index dataset</a>.</li>
+<li>Nath, I. B., Ramey, V. A. and Klenow, P. J. (2024). <a href="https://doi.org/10.3386/w32761">How much will global warming cool global growth?</a>. NBER Working Paper 32761.</li>
+<li>Probst, B. S., Toetzke, M., Kontoleon, A. et al. (2024). <a href="https://doi.org/10.1038/s41467-024-53645-z">Systematic assessment of the achieved emission reductions of carbon crediting projects</a>. Nature Communications, 15, 9562.</li>
+<li>Rennert, K. et al. (2022). <a href="https://doi.org/10.1038/s41586-022-05224-9">Comprehensive evidence implies a higher social cost of CO₂</a>. Nature, 610, 687-692.</li>
+<li>Stefánsson, H. O. (2022). <a href="https://doi.org/10.1080/21550085.2022.2104093">Should I offset or should I do more good?</a> Ethics, Policy &amp; Environment, 25(3), 225-241.</li>
+<li>Waidelich, P. et al. (2024). <a href="https://doi.org/10.1038/s41558-024-01990-8">Climate damage projections beyond annual temperature</a>. Nature Climate Change, 14, 592–599.</li>
+</ul>
+</main>
+<footer>&copy; Daniel Gerszon Mahler</footer>
+</body></html>
